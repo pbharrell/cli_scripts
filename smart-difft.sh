@@ -8,4 +8,4 @@ else
   display="inline"
 fi
 
-exec difft --color=always --display="$display" "$@"
+exec difft --color=always --syntax-highlight on --display="$display" "$@"
